@@ -14,10 +14,10 @@ by Li et al., published in *Nature Communications* (2026).
 If you use the code or data in this repository, please cite the relevant paper and archived code as follows:
 
 > **Paper:**
-> Li, H., et al. (2026). Human-influenced heterogeneity in global distribution of tropical cyclone frequency trends. *Nature Communications*.
+> Li, H., et al. (2026). Human-influenced heterogeneity in global distribution of tropical cyclone frequency trends. *Nature Communications*. [https://doi.org/10.1038/s41467-026-80623-4](https://doi.org/10.1038/s41467-026-80623-4)
 >
 > **Code:**
-> Li, H., et al. (2026). Code for "Human-influenced heterogeneity in global distribution of tropical cyclone frequency trends". *Zenodo*. [https://doi.org/10.5281/zenodo.23832300](https://doi.org/10.5281/zenodo.23832300).
+> Li, H., et al. (2026). Code for "Human-influenced heterogeneity in global distribution of tropical cyclone frequency trends". *Zenodo*. [https://doi.org/10.5281/zenodo.23832300](https://doi.org/10.5281/zenodo.23832300)
 
 
 ## 📖 Brief introduction
